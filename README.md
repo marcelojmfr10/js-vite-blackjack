@@ -1,8 +1,38 @@
-# BlackJack Vite
+# 04-blackjack-vite
 
-Pasos para ejecutar proyecto:
+Blackjack modularizado con Vite y casos de uso.
 
-1. Clonar repositorio
-2. Ejecutar ```npm install``` para reconstruir los módulos de node
-3. Correr el devServer ```npm run dev```
-4. Abrir el proyecto en: ```http://localhost:puerto```
+## Stack
+
+- Vite 5.0.8
+
+## Arquitectura
+
+- Cada regla es un caso de uso (función pura) importado por `blackjack/index.js`.
+
+### Estructura
+
+| Ruta | Contenido |
+|---|---|
+| `src/blackjack/` | Orquestación del juego |
+| `src/blackjack/usecases/` | crear-deck, pedir-carta, valor-carta |
+| `docs/` | Build publicado (GitHub Pages) |
+
+## Puesta en marcha
+
+```bash
+npm install
+npm run dev
+```
+
+## Scripts
+
+| Comando | Ejecuta |
+|---|---|
+| `npm run dev` | `vite` |
+| `npm run build` | `vite build` |
+| `npm run preview` | `vite preview` |
+
+## Notas
+
+- `docs/` es salida de build: no editar a mano.
