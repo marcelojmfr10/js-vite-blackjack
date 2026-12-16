@@ -10,6 +10,6 @@ describe("pedirCarta", () => {
   });
 
   it("falla si el deck está vacío", () => {
-    expect(() => pedirCarta([])).toThrow();
+    expect(() => pedirCarta([])).toThrow("No hay cartas en el deck");
   });
 });
